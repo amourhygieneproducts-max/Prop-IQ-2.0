@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 257 25% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 257 25% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 257 25% 15%;
+    --primary: 257 70% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 257 50% 96%;
+    --secondary-foreground: 257 25% 25%;
+    --muted: 257 50% 96%;
+    --muted-foreground: 257 15% 45%;
+    --accent: 257 80% 65%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 257 20% 87%;
+    --input: 257 20% 91%;
+    --ring: 257 70% 55%;
+    --chart-1: 257 70% 55%;
+    --chart-2: 257 80% 75%;
+    --chart-3: 173 58% 39%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --sidebar-background: 257 50% 96%;
+    --sidebar-foreground: 257 25% 25%;
+    --sidebar-primary: 257 70% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 257 50% 92%;
+    --sidebar-accent-foreground: 257 25% 25%;
+    --sidebar-border: 257 20% 87%;
+    --sidebar-ring: 257 70% 55%;
+  }
+
+  .dark {
+    --background: 257 20% 10%;
+    --foreground: 257 30% 95%;
+    --card: 257 20% 13%;
+    --card-foreground: 257 30% 95%;
+    --popover: 257 20% 10%;
+    --popover-foreground: 257 30% 95%;
+    --primary: 257 70% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 257 25% 20%;
+    --secondary-foreground: 257 30% 95%;
+    --muted: 257 25% 20%;
+    --muted-foreground: 257 20% 65%;
+    --accent: 257 80% 65%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 257 20% 25%;
+    --input: 257 25% 20%;
+    --ring: 257 80% 65%;
+    --chart-1: 257 70% 60%;
+    --chart-2: 257 80% 75%;
+    --chart-3: 173 58% 39%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

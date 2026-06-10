@@ -1,0 +1,21 @@
+section,group,account,jun23,jun22,isBold,isTotal
+"assets","Bank","Business Cheque Account",55506,45000,false,false
+"assets","Bank","Term Deposit 73",41295,40000,false,false
+"assets","Bank","Total Bank",96801,85000,true,false
+"assets","Current Assets","Accounts Receivable",10024,9000,false,false
+"assets","Current Assets","CHH Trust",-2826116,-2800000,false,false
+"assets","Current Assets","Kerrs Village Limited",-150,-150,false,false
+"assets","Current Assets","Rental Bond Receivable",11200,10000,false,false
+"assets","Current Assets","Total Current Assets",-2805042,-2781150,true,false
+"assets","Fixed Assets","Fixed Assets",14161141,13500000,true,false
+"assets","Total Assets","Total Assets",11452901,10803850,false,true
+"liabilities","Current Liabilities","Trade Creditors",0,500,false,false
+"liabilities","Current Liabilities","Rental Bond Payable",11200,10000,false,false
+"liabilities","Current Liabilities","ASB Term Loan (Total)",9388020,9500000,false,false
+"liabilities","Current Liabilities","Total Current Liabilities",10263996,10000000,true,false
+"liabilities","Total Liabilities","Total Liabilities",10263996,10000000,false,true
+"equity","Net Assets","Net Assets",1188904,803850,false,true
+"equity","Equity","Current Year Earnings",-3810,-60000,false,false
+"equity","Equity","Issued & Paid Up Capital",100,100,false,false
+"equity","Equity","Retained Earnings",1192615,863750,false,false
+"equity","Equity","Total Equity",1188904,803850,false,true

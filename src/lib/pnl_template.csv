@@ -1,0 +1,20 @@
+group,account,jun23,may23,apr23,isBold
+"Trading Income","Rental Income",96286,94196,93500,false
+"Trading Income","Outgoings received",155,0,0,false
+"Trading Income","Total Trading Income",96441,94196,93500,true
+"Gross Profit","Gross Profit",96441,94196,93500,true
+"Operating Expenses","Body Corporate Levy",0,1504,1504,false
+"Operating Expenses","Income Tax Expenses",0,116293,0,false
+"Operating Expenses","Insurance",0,1757,1757,false
+"Operating Expenses","Interest Paid on Loans - Deductible",40725,40063,39800,false
+"Operating Expenses","Interest - IRD Use of Money",0,7061,0,false
+"Operating Expenses","Property Management Fees",954,773,750,false
+"Operating Expenses","Rates",182,12447,12447,false
+"Operating Expenses","Repairs & Maintenance",660,1944,1500,false
+"Operating Expenses","Water Rates",288,453,450,false
+"Operating Expenses","Total Operating Expenses",42808,182294,56208,true
+"Net Profit","Net Profit before Taxes",53633,-88098,37292,true
+"Net Profit","Tax Allowance",15017,0,10441,false
+"Net Profit","Net Profit after Taxes",38616,-88098,26851,true
+"Surplus Cash/Cash profits","Principal Repayments",15643,16013,16000,false
+"Surplus Cash/Cash profits","Reinvestment/Reserves",22972,-104111,10851,false
